@@ -1,0 +1,10 @@
+body { background: #f9f9f9; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #191919; }
+.card { border: none; border-radius: 10px; }
+.card-header { background: #fff; border-bottom: 1px solid #e7e7e7; }
+.card-kicker { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: #666; font-weight: 600; }
+.kpi-value { font-size: 1.7rem; font-weight: 700; color: #0f4a96; line-height: 1.1; }
+.kpi-label { font-size: .8rem; color: #666; margin-top: 4px; }
+.filters .form-label { font-size: .8rem; color: #666; margin-bottom: 2px; }
+.DateInput_input { font-size: .9rem; padding: 6px 8px; }
+.dash-table-container .export { margin-bottom: 8px; border: 1px solid #c2c2c2; background: #fff;
+  border-radius: 6px; padding: 3px 10px; font-size: .8rem; }
